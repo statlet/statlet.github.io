@@ -237,22 +237,22 @@ sections:
         | :--- | :--- | :--- |
         | **김재민** | M.S. 2020 | 금융감독원 |
         | **장우녕** | M.S. 2021 | Ph.D. student in Statistics at Carnegie Mellon University |
-        | **강종경** | Postdoctoral Researcher | Professor, Kangwon National University, Chuncheon, Korea |
+        | **강종경** | Postdoc, 2021–2022 | Professor, Kangwon National University, Chuncheon, Korea |
         | **손주희** | M.S. 2022 | Meritz Fire & Marine Insurance |
         | **홍승기** | M.S. 2022 | Meritz Fire & Marine Insurance |
         | **김태현** | M.S. 2023 | Ph.D. student in Statistics at Columbia University |
         | **유창조** | M.S. 2023 | LG Electronics |
-        | **임창준** | Postdoctoral Researcher | Postdoctoral Researcher at Brigham Young University |
         | **최서원** | Ph.D. 2023 | 서울대학교 의과대학 의과학대학원 연수연구원 |
-        | **곽승우** | Postdoctoral Researcher | Professor, Sungkonghoe University, Seoul, Korea |
-        | **김기풍** | Postdoctoral Researcher | Professor, Changwon National University, Changwon, Korea |
+        | **곽승우** | Postdoc, 2021–2024 | Professor, Sungkonghoe University, Seoul, Korea |
+        | **김기풍** | Postdoc, 2022–2024 | Professor, Changwon National University, Changwon, Korea |
         | **이수진** | Ph.D. 2024 | LG Energy Solution |
         | **조동혁** | Ph.D. 2024 | Samsung SDS |
-        | **한소율** | Postdoctoral Researcher | Professor, Hannam University, Daejeon, Korea |
         | **한상일** | Ph.D. 2024 | Postdoctoral Researcher at Texas A&M Transportation Institute |
         | **윤동선** | M.S. 2025 | Ph.D. student in Statistics at University of Michigan–Ann Arbor |
+        | **한소율** | Postdoc, 2024–2025 | Professor, Hannam University, Daejeon, Korea |
         | **김우열** | M.S. 2026 | KoDATA |
         | **유지현** | M.S. 2026 | Samsung Electronics |
+        | **임창준** | Postdoc, 2025–2026 | Postdoctoral Researcher at Brigham Young University |
         
         </div>
     design:
