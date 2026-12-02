@@ -21,6 +21,10 @@ sections:
         <hr style="border: 0; border-bottom: 2px solid #e5e7eb; margin-bottom: 20px; width: 100%;">
         <ul style="font-size: 1.05rem; line-height: 1.6;">
         <li style="margin-bottom: 12px;">Identify the source of spikes: factor or mixture?<br><span style="font-size: 0.9rem; opacity: 0.7;">Lin, Liu, Pan, Yao & Zhou · <i>Biometrika</i> (2026)</span></li>
+        <li style="margin-bottom: 12px;">Representation Learning via Manifold Flattening and Reconstruction<br><span style="font-size: 0.9rem; opacity: 0.7;">Psenka, Pai, Raman, Sastry & Ma · <i>Journal of Machine Learning Research</i> (2024)</span></li>
+        <li style="margin-bottom: 12px;">Deep Fréchet Regression<br><span style="font-size: 0.9rem; opacity: 0.7;">Iao, Zhou & Müller · <i>Journal of the American Statistical Association</i> (2025)</span></li>
+        <li style="margin-bottom: 12px;">Statistical exploration of the manifold hypothesis<br><span style="font-size: 0.9rem; opacity: 0.7;">Whiteley, Gray & Rubin-Delanchy · <i>Journal of the Royal Statistical Society: Series B</i> (2026)</span></li>
+        <li style="margin-bottom: 12px;">Position: Beyond Euclidean – Foundation Models Should Embrace Non-Euclidean Geometries<br><span style="font-size: 0.9rem; opacity: 0.7;">He, Liu, Zhang, Bui, Maatouk, Yang, King, Weber & Ying · <i>arXiv</i> (2025)</span></li>
         </ul>
         </div>
     design:
